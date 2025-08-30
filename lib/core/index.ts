@@ -104,16 +104,21 @@ export default class BarrageLayoutCalculate {
       // 滚动弹幕
       const scrollBarrage = new ScrollBarrage(barrage, this.br);
       Utils.Algorithm.insertBarrageByTime(this.scrollBarrageInstances, scrollBarrage);
+      Utils.Algorithm.insertBarrageByTime(this.allBarrageInstances, scrollBarrage);
+
+      Utils.Algorithm.insertBarrageByTime(this.canShowScrollBarrageInstances, scrollBarrage);
       this.virtualTrackAlgorithm.send(scrollBarrage);
     } else if (barrage.barrageType === 'top' || barrage.barrageType === 'bottom') {
       // 固定弹幕
       const fixedBarrage = new FixedBarrage(barrage, this.br);
       Utils.Algorithm.insertBarrageByTime(this.fixedBarrageInstances, fixedBarrage);
+      Utils.Algorithm.insertBarrageByTime(this.allBarrageInstances, fixedBarrage);
       this.fixedBarrageLayout.send(fixedBarrage);
     } else if (barrage.barrageType === 'senior') {
       // 高级弹幕
       const seniorBarrage = new SeniorBarrage(barrage, this.br);
       Utils.Algorithm.insertBarrageByTime(this.seniorBarrageInstances, seniorBarrage);
+      Utils.Algorithm.insertBarrageByTime(this.allBarrageInstances, seniorBarrage);
     }
   }
 
