@@ -118,14 +118,14 @@ export default class BarrageRenderer {
 		this.preRenderCanvas = document.createElement('canvas');
 		this.preRenderCanvasCtx = this.preRenderCanvas.getContext('2d') as CanvasRenderingContext2D;
 
-		this.handleDOM();
-
 		this.preRenderOptimizer = new PreRenderOptimizer(this);
 
 		// 设置好渲染配置
 		this.setRenderConfigInternal(renderConfig || {}, true);
 		// 设置好开发配置
 		this.setDevConfig(devConfig || {});
+
+		this.handleDOM();
 
 		// 设置渲染图片
 		this.barrageImages = barrageImages;

@@ -428,7 +428,7 @@ onMounted(() => {
     video: video.value,
     barrageImages,
     renderConfig: {
-      heightReduce: 60,
+      heightReduce: 70,
 	    speed: currentSpeed.value,
       renderRegion: currentRenderRegions.value,
       fontWeight: 'bold',
@@ -539,7 +539,7 @@ const generateBarrageDataSet = () => {
     isSpecial: true,
 
     fixedNum: 200,
-    scrollNum: 300,
+    scrollNum: 1000,
     seniorNum: 0,
     specialNum: 100,
   });

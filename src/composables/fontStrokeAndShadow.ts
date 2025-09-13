@@ -34,7 +34,7 @@ export default function useFontStrokeAndShadow(barrageRenderer: Ref<BarrageRende
       name: '紫色投影',
       config: {
         shadowColor: '#B303F2',
-        shadowBlur: 1,
+        shadowBlur: 2,
         shadowOffsetX: 2,
         shadowOffsetY: 2,
       }
