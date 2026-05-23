@@ -30,3 +30,6 @@ docs/.vitepress/dist
 .pnpm-store
 dist
 
+.pnpm-store
+dist
+
